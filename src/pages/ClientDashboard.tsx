@@ -17,7 +17,6 @@ import {
   FileText,
   DollarSign,
   User,
-  MapPin,
   ArrowRight,
   Shield,
   CreditCard,

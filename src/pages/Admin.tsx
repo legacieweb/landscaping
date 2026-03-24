@@ -1,28 +1,18 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  LayoutDashboard, 
-  Users, 
   Briefcase, 
   Settings, 
-  Search, 
   Bell, 
-  TrendingUp, 
-  ArrowUpRight, 
   MessageSquare,
   BarChart3,
   LogOut,
   Leaf,
-  CheckCircle2,
-  XCircle,
   Eye,
   Plus,
   Target,
   Shield,
   Palette,
-  Mail,
-  Phone,
-  Calendar,
   DollarSign,
   Menu,
   X
