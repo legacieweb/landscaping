@@ -1,0 +1,12 @@
+# Render.com configuration file
+# https://render.com/docs/yaml-config
+
+services:
+  - type: static
+    name: landscaping-website
+    # branch: main  # Uncomment and change if your default branch is different
+    buildCommand: npm run build
+    publishDir: dist
+    # envVars:
+    #   - key: NODE_VERSION
+    #     value: "18"  # Optional: specify Node version
